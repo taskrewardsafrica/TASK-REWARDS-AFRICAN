@@ -1,0 +1,5 @@
+-- Baseline marker for the initial_rewards_platform_schema migration.
+-- This schema was provisioned directly in the linked Supabase project before GitHub migration sync was enabled.
+-- The live database migration history records version 20261230153131.
+-- This marker is intentionally non-destructive and does not recreate or alter existing production objects.
+-- For a fresh environment, provision the baseline schema from the approved schema export before applying later migrations.
