@@ -1,0 +1,10 @@
+project_id = "sdmsyboyvbzlfwujbdzd"
+
+[api]
+enabled = true
+
+[db]
+major_version = 17
+
+[functions]
+verify_jwt = true
